@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-gray-950 text-white flex items-center justify-center min-h-screen">
+    <div class="max-w-6xl mx-auto py-6 px-12">
+        <h1 class="text-4xl font-bold text-center mb-4">Youtube Plans</h1>
+        <p class="text-center text-gray-400 mb-12">Get more from Youtube with Premium Features!</p>
+
+        <!-- Pricing Grid -->
+        <div class="grid md:grid-cols-3 gap-8">
+
+            <!-- Basic Plan -->
+            <div class="bg-gray-900 rounded-3xl shadow-lg p-8 hover:scale-105 transition transform">
+                <i class="fab fa-youtube text-red-600 text-4xl mb-4"></i>
+                <h2 class="text-2xl font-semibold mb-2">Basic Plan</h2>
+                <p class="text-gray-400 mb-6">Good for casual viewers</p>
+                <p class="text-4xl font-bold mb-6">$0<span class="text-base text-gray-400">/mo</span></p>
+
+                <div>
+                    <ul class="space-y-3 mb-6 text-left">
+                        <li><i class="fas fa-check text-green-400 mr-2"></i>Access to YouTube Videos</li>
+                        <li><i class="fas fa-check text-green-400 mr-2"></i>Like, Comment & Subscribe</li>
+                        <li><i class="fas fa-times text-red-500 mr-2"></i>No Ad-free experience</li>
+                        <li><i class="fas fa-times text-red-500 mr-2"></i>No Offline Downloads</li>
+                    </ul>
+                </div>
+
+                <button class="w-full py-3 rounded-xl bg-gray-700 hover:bg-gray-600 font-semibold transition">
+                    <i class="fas fa-arrow-right mr-2"></i> <a href="https://www.youtube.com/">Continue Free</a>
+                </button>
+            </div>
+
+            <!-- Premium Plan (Highlighted) -->
+            <div class="bg-gradient-to-r from-red-600 to-pink-600 rounded-3xl shadow-xl p-8 text-center scale-110 relative">
+
+                <!-- Badge -->
+                <span
+                    class="absolute top-0 right-0 bg-yellow-400 text-black text-xs font-bold px-3 py-1 rounded-bl-lg">Most
+                    Popular!</span>
+
+                <i class="fas fa-play-circle text-white text-4xl mb-4"></i>
+                <h2 class="text-2xl font-semibold mb-2">Premium Plan</h2>
+                <p class="text-gray-200 mb-6">Best for ad-free experience!</p>
+                <p class="text-4xl font-bold mb-6">$99<span class="text-base text-gray-200">/mo</span></p>
+
+                <div>
+                    <ul class="space-y-3 mb-6 text-left">
+                        <li><i class="fas fa-check text-white mr-2"></i>Ad-free YouTube</li>
+                        <li><i class="fas fa-check text-white mr-2"></i>Background Play</li>
+                        <li><i class="fas fa-check text-white mr-2"></i>Offline Downloads</li>
+                        <li><i class="fas fa-check text-white mr-2"></i>YouTube Music Premium</li>
+                    </ul>
+                </div>
+
+                <button class="w-full py-3 rounded-xl bg-white text-red-600 font-semibold hover:bg-gray-200 transition">
+                    <i class="fas fa-crown mr-2"></i> <a href="https://www.youtube.com/premium?ybp=Sg0IBhIJdW5saW1pdGVk4AEB">Get Premium</a>
+                </button>
+            </div>
+
+            <!-- Family Plan -->
+            <div class="bg-gray-900 rounded-3xl shadow-lg p-8 hover:scale-105 transition transform">
+                <i class="fas fa-users text-blue-400 text-4xl mb-4"></i>
+                <h2 class="text-2xl font-semibold mb-2">Family Plan</h2>
+                <p class="text-gray-400 mb-6">Perfect for up to 5 members</p>
+                <p class="text-4xl font-bold mb-6">$179<span class="text-base text-gray-400">/mo</span></p>
+
+                <div>
+                    <ul class="space-y-3 mb-6 text-left">
+                        <li><i class="fas fa-check text-green-400 mr-2"></i>Ad-free YouTube</li>
+                        <li><i class="fas fa-check text-green-400 mr-2"></i>Background Play</li>
+                        <li><i class="fas fa-times text-green-400 mr-2"></i>Offline Downloads</li>
+                        <li><i class="fas fa-times text-green-400 mr-2"></i>Up to 6 Accounts</li>
+                    </ul>
+                </div>
+
+                <button class="w-full py-3 rounded-xl bg-red-600 hover:bg-red-700 font-semibold transition">
+                    <i class="fas fa-users mr-2"></i> <a href="https://www.youtube.com/premium?ybp=Sg0IBhIJdW5saW1pdGVk4AEB">Choose Family</a>
+                </button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
